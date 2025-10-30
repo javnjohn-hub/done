@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Javn John | Home</title>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+  <header>
+
+    <img src="img/bigJandlilQ.jpg" alt="me and my dog">
+
+    <h1>Welcome to My website</h1>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="html/aboutme.html">About</a>
+      <a href="html/classes.html">Classes</a>
+      <a href="html/goals.html">Goals</a>
+      <a href="html/contact.html">contact</a>
+    </nav>
+  </header>
+
+<section id="Javyn">
+    <div>
+      <img id="Javyn-image" src="img/unnamed (5).jpg" alt="Me">
+      <p> This website will be about me my classes, goal, hobby's and more.                                                                           </p>
+      <p> I hope this website will help you understand me more and how I work. </p>
+    </div>
+ <div>
+      <p><strong>most importen thangs to me</strong></p>
+      <ul>
+        <li>family</li>
+        <li>food</li>
+        <li>friends</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Javyn Johnson
+  </footer>
+</body>
+</html>
